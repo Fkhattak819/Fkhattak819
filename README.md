@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Fahd Khattak. Software engineer and game developer in Lafayette, Louisiana. Computer Science, LSU '27.">
-</picture>
-
 ### I build production software and games people actually play.
 
 I'm a senior in Computer Science at LSU, graduating in May 2027 and looking for new-grad software engineering roles. I've interned at JPMorgan Chase, Northrop Grumman and Shell.
